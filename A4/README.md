@@ -136,6 +136,110 @@ The project name is: **MoveMate**.
 
 ## 2.2. Smartwatch
 
+### H1 – Visibility of System Status
+1. **Where:** Self-reflection quiz and Create event screen  
+   **What:** The app lacks a visual indicator to report quiz progress or the event creation step. The user does not know how long the quiz is or how many questions remain.  
+   **Why:** The user doesn't know what percentage of progress they have reached. A progress bar appears on some pages but disappears on others, or is missing entirely.  
+   **Severity:** 2
+
+2. **Where:** Calendar, Event list, and Homepage  
+   **What:** Feedback is ambiguous or missing. The "Check-in" button name doesn't explain the action. In the calendar, a small dot doesn't clarify if an event is booked or just scheduled. It is not visible which events were created by the user vs. others.  
+   **Why:** The system does not provide appropriate and immediate feedback. The user must rely on memory or guess the button's function (e.g., "Check-in" actually means self-reflection).  
+   **Severity:** 2–3
+
+3. **Where:** Quiz and Event Creation flow  
+   **What:** There is no feedback/confirmation screen after creating an event or finishing the quiz. It is not clear if the daily emotional check-in has already been done for the day.  
+   **Why:** Users should be informed about the changes they requested (e.g., success state) and the frequency limits of actions.  
+   **Severity:** 2–3
+
+### H2 – Match Between System and the Real World
+1. **Where:** Create event screen  
+   **What:** The user cannot insert the title of the event during creation, yet existing events display a title.  
+   **Why:** The app doesn't follow the normal event creation flow or mental model. Information requested is inconsistent with information displayed.  
+   **Severity:** 3
+
+2. **Where:** Homepage ("Check-in" Button)  
+   **What:** The smiling emoji icon on the "Check-in" button does not suggest the idea of "Check-in" or self-reflection.  
+   **Why:** Using an unfamiliar or ambiguous metaphor does not match the expected real-world function; a smiling face does not clearly convey the diary/mood function.  
+   **Severity:** 3
+
+3. **Where:** Event Details (Scrolling)  
+   **What:** The scroll bar is digital rather than analog (e.g., using the watch crown).  
+   **Why:** The interaction does not follow the familiar conventions expected for a smartwatch device.  
+   **Severity:** 3
+
+### H3 – User Control and Freedom
+1. **Where:** Calendar and Event screens  
+   **What:** The user cannot modify, delete, or check the summary of an event they created.  
+   **Why:** Users should be able to correct information they have entered or manage events they organized.  
+   **Severity:** 3–4
+
+2. **Where:** Homepage and Quiz  
+   **What:** The self-reflection quiz is mandatory to access other features (events) and can only be done once a day.  
+   **Why:** The user is forced into a tunnel and cannot redo the task or access the main app features without completing the specific flow first.  
+   **Severity:** 4
+
+### H4 – Consistency and Standards
+1. **Where:** Event List and Creation  
+   **What:** Inconsistencies in logic and visuals: Users can set a radius filter in the list but create events outside that radius. Progress bars disappear on some pages. Selected data backgrounds vary (black vs white). Address formats differ (State included vs excluded).  
+   **Why:** Users may believe they are creating an event within the filter distance. Visual inconsistencies confuse the user regarding system status and data formatting.  
+   **Severity:** 1–3
+
+2. **Where:** Event Details  
+   **What:** The "Join" button is visible even for events created by the user. The "Leave" button is ambiguous regarding whether it means leaving the event or the screen.  
+   **Why:** A user should not be able to "Join" their own event. Labels should clearly communicate the action (e.g., "Back" vs "Leave Event").  
+   **Severity:** 3–4
+
+### H5 – Error Prevention
+1. **Where:** Quiz and Event Creation  
+   **What:** Swiping right to go back causes immediate data loss without a confirmation warning.  
+   **Why:** The application should prevent unwanted data loss from accidental navigation.  
+   **Severity:** 4
+
+2. **Where:** Input fields (Voice and Participants)  
+   **What:** Voice dictation accepts text without validation. It is unclear if the participant number is a minimum or maximum.  
+   **Why:** Users may enter invalid addresses or incorrect participant constraints because the fields are unclear or lack validation.  
+   **Severity:** 3
+
+### H6 – Recognition Rather Than Recall
+1. **Where:** Calendar page  
+   **What:** There are no arrows to indicate how to scroll to change the month.  
+   **Why:** Users do not know, without trying, if they have to swipe up-down or left-right to change the view.  
+   **Severity:** 1
+
+2. **Where:** Calendar screen  
+   **What:** The user cannot distinguish between an event they created and one they joined by looking at the calendar.  
+   **Why:** The user has to remember which are the events they created versus the ones they joined.  
+   **Severity:** 2
+
+### H7 – Flexibility and Efficiency of Use
+1. **Where:** List of events/activities  
+   **What:** The "Create event" button is located only at the end of the list.  
+   **Why:** This forces the user to scroll through the entire list to find the option, making the action inefficient if the list is long.  
+   **Severity:** 2–3
+
+2. **Where:** Input mechanisms (Distance, Voice, Participants)  
+   **What:** Distance selection is limited to discrete values (1, 2, 5, 10 km) without custom or "All" options. Voice input for descriptions is chaotic. Scrolling through participant numbers is slow.  
+   **Why:** Limits personalization (no custom radius), makes entering complex info chaotic, and scrolling large numbers is inefficient.  
+   **Severity:** 1–4
+
+3. **Where:** Mood Setting  
+   **What:** The section uses a questionnaire instead of quick buttons (e.g., emojis) for mood selection.  
+   **Why:** This approach is inefficient for a frequent action on a small device like a smartwatch.  
+   **Severity:** 2
+
+### H8 – Aesthetic and Minimalist Design
+1. **Where:** Event Details (Scrolling)  
+   **What:** When scrolling down, the absence of a background or visual support makes the experience feel "completely flat."  
+   **Why:** Even for a low-fi prototype, the lack of visual hierarchy makes the experience feel less engaging.  
+   **Severity:** 0
+
+### H9 – Help Users Recognize, Diagnose, and Recover from Errors
+1. **Where:** Screen of an event/activity  
+   **What:** There is no check (confirmation) on the join/leave action.  
+   **Why:** The user can accidentally join or leave an event without a safety net.  
+   **Severity:** 2
+
 # 3. Choosen Paper Prototype and Motivantion
 We choose to move on with the **smartphone prototype**. Because it offers more flexibility (for instance, creating a new event is easier on the smartphone using the keyboard, whereas the smartwatch relies on a voice assistant, which can be more challenging to use). The smartphone is also simplet to use, it can supports more features and it is more widely accessible, as not everone owns a smartwatch, but almost everyone has a smartphone.
 
