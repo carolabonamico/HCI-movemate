@@ -240,7 +240,7 @@ The project name is: **MoveMate**.
 We have chosen to move forward with the **Smartphone Prototype**.
 
 **Motivation:**
-The smartphone platform offers significantly higher flexibility and efficiency for our specific use cases. Specifically, complex tasks such as creating a new event are much more usable on a smartphone interface (utilizing a full keyboard) compared to the smartwatch, which relies heavily on voice assistants or limited inputs—features that proved challenging and error-prone in our low-fidelity testing. Furthermore, the smartphone is more widely accessible and capable of supporting the rich feature set required for *MoveMate*.
+The smartphone platform offers significantly higher flexibility and efficiency for our specific use cases. Specifically, complex tasks such as creating a new event are much more usable on a smartphone interface (utilizing a full keyboard) compared to the smartwatch, which relies heavily on voice assistants or limited inputs which are features that proved challenging and error-prone in our low-fidelity testing. Furthermore, the smartphone is more widely accessible and capable of supporting the rich feature set required for *MoveMate*.
 
 We did not explicitly move features from the Smartwatch to the Smartphone, as the Smartphone prototype already encompassed the core functionality with better usability potential.
 
