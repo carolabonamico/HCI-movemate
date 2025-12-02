@@ -247,7 +247,11 @@ We did not explicitly move features from the Smartwatch to the Smartphone, as th
 # 4. Medium-Fidelity Prototype Screens
 We have created two interactive medium-fidelity screens in Figma, focusing on the **Home Page** and the **Plan an Event** flow. These screens were selected because they represent the most frequent user actions and contained several high-priority violations regarding consistency and navigation.
 
-**Public Link:** [FIGMA LINK HERE]
+![Screen 1 and 2](img/screens.png)
+
+**Public Link:** [Figma Public Link](https://www.figma.com/design/I6HEvXqhgwLMr2Npo5V78G/MoveMate-Medium-Fidelity?node-id=0-1&t=TzLgnOvgrvSNZiAq-1)
+
+**Note:** In the Figma link there is an interactive sequence that can be run as a prototype, with some elements implemented. To correctly view the interactions, start from the "Home Page". Also, the “Plan an Event" screen in the screenshot above shows the empty skeleton (what a user sees before entering any data), while in the interactive prototype example, the fields appear already filled in.
 
 **Fixed Violations in these screens:**
 * **H1.1 & H4.7 (Visibility & Consistency):** The navigation bar now clearly highlights the active screen (Home icon vs. Plus icon) to show system status.
